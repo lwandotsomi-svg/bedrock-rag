@@ -1,0 +1,6 @@
+# Local ingestion dependencies — not deployed to Lambda
+boto3>=1.34
+faiss-cpu>=1.8
+numpy>=1.26
+langchain>=0.2
+langchain-community>=0.2

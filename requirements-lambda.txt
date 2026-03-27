@@ -1,0 +1,6 @@
+# Lambda runtime dependencies
+# boto3 is pre-installed in the Lambda Python environment.
+# faiss-cpu and numpy must be compiled for Amazon Linux 2 / Python 3.11.
+# Build these on a compatible environment (see scripts/package.ps1).
+faiss-cpu>=1.8
+numpy>=1.26

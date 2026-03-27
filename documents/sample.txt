@@ -1,0 +1,19 @@
+What is retrieval-augmented generation?
+
+Retrieval-augmented generation (RAG) is a technique that combines information retrieval with large language model generation. Instead of relying solely on the knowledge encoded in a model during training, RAG first retrieves relevant documents or text passages from an external data source and then uses those passages as context when generating an answer.
+
+How does RAG work?
+
+The process has two main phases. In the ingestion phase, documents are split into smaller chunks, each chunk is converted into a numerical vector called an embedding, and those vectors are stored in a vector database or index for fast similarity search. In the query phase, a user submits a question, it is converted into an embedding using the same model, the index is searched for the most similar chunks, and the retrieved chunks are passed as context to a language model that generates a final answer.
+
+Why use RAG?
+
+RAG is useful when the required knowledge changes frequently, when the knowledge base is too large to fit in a model's context window at inference time, or when traceable sources are important for verifying answers. It is generally cheaper and faster to update the knowledge base than to retrain or fine-tune a model.
+
+What is FAISS?
+
+FAISS stands for Facebook AI Similarity Search. It is an open-source library for efficient similarity search and clustering of dense vectors. It supports both exact and approximate nearest-neighbour search and is well-suited for small to medium document collections.
+
+What is Amazon Bedrock?
+
+Amazon Bedrock is a managed AWS service that provides access to foundation models from Amazon and third-party providers through a unified API. It supports text generation, embeddings, image generation, and other model types without requiring the customer to manage model infrastructure.
